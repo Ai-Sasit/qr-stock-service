@@ -1,0 +1,70 @@
+# Go binaries for debugging
+bin/
+obj/
+*.exe
+*.exe~
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Go workspace file
+go.work
+
+# Dependency directories
+vendor/
+
+# Air - Live reload for Go
+tmp/
+air.log
+
+# Logs
+logs/
+*.log
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+.DS_Store
+*.sublime-workspace
+*.sublime-project
+
+# Environment files (keep examples)
+.env
+!.env.example
+
+# SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Node modules and build outputs
+frontend/node_modules/
+frontend/dist/
+frontend/.nuxt/
+frontend/.output/
+frontend/coverage/
+
+# OSX
+.DS_Store
+
+# Project specific
+data.db
+local.db
+
+# Temp files
+.tmp/
+tmp/
+
+# Build artifacts
+build/
+dist/
+
+bun.lock
